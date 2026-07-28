@@ -1,0 +1,23 @@
+# Brings up Postgres with the pgvector extension so the whole pipeline runs
+# locally with no hosted vector database. The image ships the extension; the
+# init script below enables it and matches the credentials in .env.example.
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: rageval
+      POSTGRES_PASSWORD: rageval
+      POSTGRES_DB: rageval
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docker/init-pgvector.sql:/docker-entrypoint-initdb.d/init-pgvector.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rageval -d rageval"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  pgdata:

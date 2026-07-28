@@ -1,0 +1,32 @@
+name: ci
+
+# Runs the linter and the deterministic, API-free test suite on every push and
+# pull request. No API keys are referenced here by design: the tests exercise the
+# non-LLM logic (chunking, fusion, metric computation) against the mock provider,
+# so CI never needs a secret and never spends money.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install (dev extras only — no heavy model or DB deps needed for the CI suite)
+        run: |
+          python -m pip install --upgrade pip
+          pip install ruff pytest numpy tiktoken rank-bm25 pydantic pydantic-settings
+
+      - name: Lint
+        run: ruff check .
+
+      - name: Test (non-LLM suite)
+        run: pytest -q

@@ -1,0 +1,2167 @@
+{
+  "config_label": "cs128_ov16_dense_k5",
+  "config": {
+    "chunk_size": 128,
+    "chunk_overlap": 16,
+    "chunk_strategy": "token",
+    "strategy": "dense",
+    "top_k": 5,
+    "candidate_k": 30,
+    "rrf_k": 60
+  },
+  "n_items": 48,
+  "n_judged": 0,
+  "ks": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "recall_at_k": {
+    "1": 0.9791666666666666,
+    "3": 1.0,
+    "5": 1.0,
+    "10": 1.0
+  },
+  "mrr_at_k": {
+    "1": 0.9791666666666666,
+    "3": 0.9895833333333334,
+    "5": 0.9895833333333334,
+    "10": 0.9895833333333334
+  },
+  "judged": false,
+  "mean_faithfulness": null,
+  "mean_relevance": null,
+  "judge_parse_rate": null,
+  "citation_coverage": null,
+  "mean_prompt_tokens": 0.0,
+  "mean_completion_tokens": 0.0,
+  "mean_total_tokens": 0.0,
+  "mean_usd_cost": 0.0,
+  "latency_p50_ms": 0.9293555003750953,
+  "latency_p95_ms": 1.2021095492855236,
+  "stage_latency_p50_ms": {
+    "dense": 0.7319970000025933,
+    "embed": 0.17062100005205139
+  },
+  "stage_latency_p95_ms": {
+    "dense": 0.9962775494386731,
+    "embed": 0.23614479969182867
+  },
+  "generator_model": null,
+  "judge_model": null,
+  "items": [
+    {
+      "id": "q001",
+      "question": "In the APS-RAG evaluation on APS-Bench, what strict vital-nugget recall did the naive BM25 baseline achieve compared with the full corrective Agentic GraphRAG?",
+      "retrieved_doc_ids": [
+        "2607.24663",
+        "2607.18603",
+        "2607.18756",
+        "2607.10316",
+        "2607.17142",
+        "2607.10316",
+        "2607.09822",
+        "2607.24475",
+        "2607.20655",
+        "2607.19301"
+      ],
+      "gold_doc_ids": [
+        "2607.24663"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.36105899926042184,
+        "dense": 1.701359999970009
+      },
+      "total_ms": 2.062418999230431
+    },
+    {
+      "id": "q002",
+      "question": "What is 'Attribution Hallucination' as described in the study of evidence attribution for visual document understanding?",
+      "retrieved_doc_ids": [
+        "2607.24651",
+        "2607.24651",
+        "2607.24554",
+        "2607.24651",
+        "2607.24554",
+        "2607.19836",
+        "2607.18825",
+        "2607.12257",
+        "2607.10463",
+        "2607.19836"
+      ],
+      "gold_doc_ids": [
+        "2607.24651"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.2172209997297614,
+        "dense": 1.0506769995117793
+      },
+      "total_ms": 1.2678979992415407
+    },
+    {
+      "id": "q003",
+      "question": "How does LaRec introduce diverse reasoning paths for generative recommendation instead of a single deterministic latent path?",
+      "retrieved_doc_ids": [
+        "2607.24617",
+        "2607.24617",
+        "2607.24617",
+        "2607.24402",
+        "2607.12945",
+        "2607.21519",
+        "2607.12945",
+        "2607.12425",
+        "2607.24255",
+        "2607.10541"
+      ],
+      "gold_doc_ids": [
+        "2607.24617"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.21762600044894498,
+        "dense": 0.8042529998419923
+      },
+      "total_ms": 1.0218790002909373
+    },
+    {
+      "id": "q004",
+      "question": "In the IIMRec multimodal recommendation framework, what is Neighborhood Consistency Edge Reweighting (NCER) and what principle does it apply?",
+      "retrieved_doc_ids": [
+        "2607.24607",
+        "2607.24607",
+        "2607.24607",
+        "2607.10909",
+        "2607.21028",
+        "2607.18600",
+        "2607.09908",
+        "2607.09988",
+        "2607.18152",
+        "2607.23762"
+      ],
+      "gold_doc_ids": [
+        "2607.24607"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.18870999974751612,
+        "dense": 0.770393000493641
+      },
+      "total_ms": 0.9591030002411571
+    },
+    {
+      "id": "q005",
+      "question": "What advantage does the Dynamic Semantic Channel Hashing (DSCH) loss offer over the previous fixed-channel formulation, and what evaluation metric does the paper endorse?",
+      "retrieved_doc_ids": [
+        "2607.24567",
+        "2607.24567",
+        "2607.24567",
+        "2607.19802",
+        "2607.18756",
+        "2607.13398",
+        "2607.09908",
+        "2607.23121",
+        "2607.13398",
+        "2607.21333"
+      ],
+      "gold_doc_ids": [
+        "2607.24567"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.16854700061230687,
+        "dense": 0.7490469997719629
+      },
+      "total_ms": 0.9175940003842697
+    },
+    {
+      "id": "q006",
+      "question": "What is the 'Visual Attention Sink' identified in DeCoRAG, and how much does its RAP-Crop mechanism reduce offline graph-construction prompt tokens?",
+      "retrieved_doc_ids": [
+        "2607.24554",
+        "2607.24554",
+        "2607.24651",
+        "2607.24554",
+        "2607.18609",
+        "2607.24651",
+        "2607.09822",
+        "2607.16321",
+        "2607.22392",
+        "2607.24165"
+      ],
+      "gold_doc_ids": [
+        "2607.24554"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.17082999966078205,
+        "dense": 0.807600000371167
+      },
+      "total_ms": 0.978430000031949
+    },
+    {
+      "id": "q007",
+      "question": "Which two fully unsupervised sentence-embedding strategies are compared for ancient languages, and what online tool makes the pipeline available?",
+      "retrieved_doc_ids": [
+        "2607.24542",
+        "2607.24542",
+        "2607.23507",
+        "2607.10316",
+        "2607.22841",
+        "2607.24651",
+        "2607.24542",
+        "2607.10016",
+        "2607.22042",
+        "2607.23006"
+      ],
+      "gold_doc_ids": [
+        "2607.24542"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.17391100027452921,
+        "dense": 0.7257770002979669
+      },
+      "total_ms": 0.8996880005724961
+    },
+    {
+      "id": "q008",
+      "question": "In the benchmark evaluating RAG for French immigration law, how many annotated profiles were used and which model scales were compared?",
+      "retrieved_doc_ids": [
+        "2607.24449",
+        "2607.18825",
+        "2607.22479",
+        "2607.11109",
+        "2607.18825",
+        "2607.20101",
+        "2607.14400",
+        "2607.23507",
+        "2607.10239",
+        "2607.11267"
+      ],
+      "gold_doc_ids": [
+        "2607.24449"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.16854600016813492,
+        "dense": 0.7311939998544403
+      },
+      "total_ms": 0.8997400000225753
+    },
+    {
+      "id": "q009",
+      "question": "In the TraceTarnish ablation study, which module was most effective at anonymizing text authorship against stylometric systems, and what techniques does it use?",
+      "retrieved_doc_ids": [
+        "2607.24411",
+        "2607.24411",
+        "2607.24542",
+        "2607.23006",
+        "2607.22684",
+        "2607.22684",
+        "2607.09316",
+        "2607.15771",
+        "2607.22479",
+        "2607.23006"
+      ],
+      "gold_doc_ids": [
+        "2607.24411"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.1992249999602791,
+        "dense": 0.7328000001507462
+      },
+      "total_ms": 0.9320250001110253
+    },
+    {
+      "id": "q010",
+      "question": "What business metric gains did OxygenREC-v2 achieve over OxygenREC-v1 in online A/B tests on JD.com?",
+      "retrieved_doc_ids": [
+        "2607.24255",
+        "2607.18796",
+        "2607.10096",
+        "2607.12578",
+        "2607.14556",
+        "2607.19987",
+        "2607.24255",
+        "2607.14604",
+        "2607.10239",
+        "2607.23893"
+      ],
+      "gold_doc_ids": [
+        "2607.24255"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.1678079997873283,
+        "dense": 0.7143029997678241
+      },
+      "total_ms": 0.8821109995551524
+    },
+    {
+      "id": "q011",
+      "question": "What Recall@1 did PCA-GAT achieve on the aerospace machining process planning dataset, and how large was that dataset?",
+      "retrieved_doc_ids": [
+        "2607.24213",
+        "2607.24213",
+        "2607.24213",
+        "2607.17017",
+        "2607.15696",
+        "2607.15576",
+        "2607.22949",
+        "2607.24439",
+        "2607.13728",
+        "2607.24663"
+      ],
+      "gold_doc_ids": [
+        "2607.24213"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.16157499976543477,
+        "dense": 0.8939870003814576
+      },
+      "total_ms": 1.0555620001468924
+    },
+    {
+      "id": "q012",
+      "question": "Which reinforcement learning algorithm is proposed for the UAV trajectory optimization subproblem in IRS-assisted low-altitude communications, and what does it combine?",
+      "retrieved_doc_ids": [
+        "2607.24183",
+        "2607.24183",
+        "2607.24183",
+        "2607.18689",
+        "2607.11954",
+        "2607.14192",
+        "2607.24255",
+        "2607.09908",
+        "2607.13398",
+        "2607.18013"
+      ],
+      "gold_doc_ids": [
+        "2607.24183"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.1803129998734221,
+        "dense": 0.7580370001960546
+      },
+      "total_ms": 0.9383500000694767
+    },
+    {
+      "id": "q013",
+      "question": "In the n-Clue study of conjunctive cross-page retrieval, what gap exists between finding a gold document and succeeding complete-first for the strongest hybrid?",
+      "retrieved_doc_ids": [
+        "2607.24165",
+        "2607.23561",
+        "2607.15253",
+        "2607.22479",
+        "2607.23006",
+        "2607.15253",
+        "2607.24165",
+        "2607.22042",
+        "2607.23006",
+        "2607.24165"
+      ],
+      "gold_doc_ids": [
+        "2607.24165"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.16705500001990004,
+        "dense": 0.7626700007676845
+      },
+      "total_ms": 0.9297250007875846
+    },
+    {
+      "id": "q014",
+      "question": "How does MEMOIR compare with UniSRec on aggregate NDCG@10 for the Amazon Reviews 2023 Electronics and Clothing categories?",
+      "retrieved_doc_ids": [
+        "2607.23986",
+        "2607.23986",
+        "2607.23986",
+        "2607.13493",
+        "2607.24439",
+        "2607.15771",
+        "2607.23749",
+        "2607.23893",
+        "2607.23806",
+        "2607.14556"
+      ],
+      "gold_doc_ids": [
+        "2607.23986"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.16779500037955586,
+        "dense": 0.7837709999876097
+      },
+      "total_ms": 0.9515660003671655
+    },
+    {
+      "id": "q015",
+      "question": "In the study of individual naming by grounded language models, in what percentage of responses did models name an individual professional, and how did real estate compare to insurance?",
+      "retrieved_doc_ids": [
+        "2607.23893",
+        "2607.23893",
+        "2607.13304",
+        "2607.23893",
+        "2607.18039",
+        "2607.23893",
+        "2607.20101",
+        "2607.22949",
+        "2607.14835",
+        "2607.14835"
+      ],
+      "gold_doc_ids": [
+        "2607.23893"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.16822999987198273,
+        "dense": 0.7230299997900147
+      },
+      "total_ms": 0.8912599996619974
+    },
+    {
+      "id": "q016",
+      "question": "How many X-ray absorption spectroscopy spectra were produced by the multimodal battery-literature mining pipeline, and how many absorbing elements do they span?",
+      "retrieved_doc_ids": [
+        "2607.23886",
+        "2607.23886",
+        "2607.24663",
+        "2607.15576",
+        "2607.24165",
+        "2607.10096",
+        "2607.12229",
+        "2607.12257",
+        "2607.14035",
+        "2607.17538"
+      ],
+      "gold_doc_ids": [
+        "2607.23886"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.18252700010634726,
+        "dense": 0.6880020000608056
+      },
+      "total_ms": 0.8705290001671528
+    },
+    {
+      "id": "q017",
+      "question": "In the frozen 12B verified-memory system, what accuracy was achieved across the 180 fresh instances and at what generation-token cost?",
+      "retrieved_doc_ids": [
+        "2607.23806",
+        "2607.23806",
+        "2607.23806",
+        "2607.23806",
+        "2607.18600",
+        "2607.12257",
+        "2607.18756",
+        "2607.12946",
+        "2607.12188",
+        "2607.12257"
+      ],
+      "gold_doc_ids": [
+        "2607.23806"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.1839259994085296,
+        "dense": 0.7966399998622364
+      },
+      "total_ms": 0.980565999270766
+    },
+    {
+      "id": "q018",
+      "question": "What NDCG@20 and Hit@20 did ClawRec achieve on its ClawRec-SimBench benchmark?",
+      "retrieved_doc_ids": [
+        "2607.23779",
+        "2607.13493",
+        "2607.24232",
+        "2607.20655",
+        "2607.18152",
+        "2607.21951",
+        "2607.19802",
+        "2607.12946",
+        "2607.11564",
+        "2607.17538"
+      ],
+      "gold_doc_ids": [
+        "2607.23779"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.17453399959777016,
+        "dense": 0.6975470005272655
+      },
+      "total_ms": 0.8720810001250356
+    },
+    {
+      "id": "q019",
+      "question": "In the YouTube Music study of novelty and freshness interventions, which intervention produced the largest new-release lift?",
+      "retrieved_doc_ids": [
+        "2607.23749",
+        "2607.23749",
+        "2607.23718",
+        "2607.13493",
+        "2607.14556",
+        "2607.23749",
+        "2607.19987",
+        "2607.18039",
+        "2607.22969",
+        "2607.19020"
+      ],
+      "gold_doc_ids": [
+        "2607.23749"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.17041200044332072,
+        "dense": 0.728156000150193
+      },
+      "total_ms": 0.8985680005935137
+    },
+    {
+      "id": "q020",
+      "question": "What two complementary mechanisms does the Melo music recommendation agent use to address entity hallucination and long-tail degradation?",
+      "retrieved_doc_ids": [
+        "2607.23718",
+        "2607.23718",
+        "2607.23718",
+        "2607.23749",
+        "2607.19802",
+        "2607.09540",
+        "2607.15114",
+        "2607.18600",
+        "2607.16633",
+        "2607.19189"
+      ],
+      "gold_doc_ids": [
+        "2607.23718"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.15826599974388955,
+        "dense": 0.6908810000822996
+      },
+      "total_ms": 0.8491469998261891
+    },
+    {
+      "id": "q021",
+      "question": "In 'Towards a Relevance Posterior', how much did a learned query-independent document prior improve the LLM re-ranker RankZephyr?",
+      "retrieved_doc_ids": [
+        "2607.23561",
+        "2607.23561",
+        "2607.15555",
+        "2607.23561",
+        "2607.18796",
+        "2607.15555",
+        "2607.10555",
+        "2607.17142",
+        "2607.17142",
+        "2607.15555"
+      ],
+      "gold_doc_ids": [
+        "2607.23561"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.18468100006430177,
+        "dense": 0.895249999302905
+      },
+      "total_ms": 1.0799309993672068
+    },
+    {
+      "id": "q022",
+      "question": "What is the focus of the embedding-model decision framework built around T3EM, and what benchmark landscape does it situate its findings within?",
+      "retrieved_doc_ids": [
+        "2607.23507",
+        "2607.23507",
+        "2607.22413",
+        "2607.12277",
+        "2607.10909",
+        "2607.15591",
+        "2607.10909",
+        "2607.10096",
+        "2607.18152",
+        "2607.23561"
+      ],
+      "gold_doc_ids": [
+        "2607.23507"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.2006250006161281,
+        "dense": 0.833783000416588
+      },
+      "total_ms": 1.0344080010327161
+    },
+    {
+      "id": "q023",
+      "question": "What retrieval decomposition does SMART exploit, and what conversion-rate improvement did it achieve in the online A/B test at Snap?",
+      "retrieved_doc_ids": [
+        "2607.10239",
+        "2607.23121",
+        "2607.18756",
+        "2607.23806",
+        "2607.12257",
+        "2607.10239",
+        "2607.18626",
+        "2607.23121",
+        "2607.24567",
+        "2607.18796"
+      ],
+      "gold_doc_ids": [
+        "2607.23121"
+      ],
+      "recall_at_k": {
+        "1": 0.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 0.0,
+        "3": 0.5,
+        "5": 0.5,
+        "10": 0.5
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.23918699935165932,
+        "dense": 0.6858420001663035
+      },
+      "total_ms": 0.9250289995179628
+    },
+    {
+      "id": "q024",
+      "question": "How does EGR (Embedding-Native Generative Retrieval) differ from Semantic-ID methods, and what production lift did it deliver?",
+      "retrieved_doc_ids": [
+        "2607.23038",
+        "2607.23038",
+        "2607.18796",
+        "2607.14035",
+        "2607.09540",
+        "2607.22413",
+        "2607.17538",
+        "2607.11392",
+        "2607.23507",
+        "2607.23507"
+      ],
+      "gold_doc_ids": [
+        "2607.23038"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.16810700071800966,
+        "dense": 0.7131879992812173
+      },
+      "total_ms": 0.881294999999227
+    },
+    {
+      "id": "q025",
+      "question": "What answer scores did VecTree-RAG obtain on QASPER, LitQA2, and MOSAIC, and how did its evidence-page precision compare with baselines on QASPER?",
+      "retrieved_doc_ids": [
+        "2607.23006",
+        "2607.23006",
+        "2607.14400",
+        "2607.11933",
+        "2607.10316",
+        "2607.24663",
+        "2607.14400",
+        "2607.11933",
+        "2607.18102",
+        "2607.11267"
+      ],
+      "gold_doc_ids": [
+        "2607.23006"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.16623100054857787,
+        "dense": 0.6720660003338708
+      },
+      "total_ms": 0.8382970008824486
+    },
+    {
+      "id": "q026",
+      "question": "In the shot-count study, what U-shaped behavior did Llama 3.3 70B show, and what parsing artifact was corrected?",
+      "retrieved_doc_ids": [
+        "2607.22969",
+        "2607.22969",
+        "2607.22969",
+        "2607.22706",
+        "2607.12257",
+        "2607.24651",
+        "2607.22969",
+        "2607.22949",
+        "2607.23006",
+        "2607.24411"
+      ],
+      "gold_doc_ids": [
+        "2607.22969"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.1938840005095699,
+        "dense": 0.7555120000688476
+      },
+      "total_ms": 0.9493960005784174
+    },
+    {
+      "id": "q027",
+      "question": "In the product attribute extraction study on MAVE, how much larger was the variance from evaluation methodology than from model choice, and what ground-truth noise rate was found?",
+      "retrieved_doc_ids": [
+        "2607.22949",
+        "2607.22949",
+        "2607.22949",
+        "2607.13304",
+        "2607.21951",
+        "2607.23893",
+        "2607.20655",
+        "2607.23986",
+        "2607.19987",
+        "2607.09502"
+      ],
+      "gold_doc_ids": [
+        "2607.22949"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.1811640004234505,
+        "dense": 0.6714239998473204
+      },
+      "total_ms": 0.8525880002707709
+    },
+    {
+      "id": "q028",
+      "question": "In the DS@GT FinMMEval submission, what is Retrieval-Augmented Direct Scoring (RADS) and how did chain-of-thought prompting affect Greek accuracy?",
+      "retrieved_doc_ids": [
+        "2607.22841",
+        "2607.22841",
+        "2607.14390",
+        "2607.14400",
+        "2607.18626",
+        "2607.18481",
+        "2607.22042",
+        "2607.10316",
+        "2607.18756",
+        "2607.23986"
+      ],
+      "gold_doc_ids": [
+        "2607.22841"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.1827770001909812,
+        "dense": 0.6553849998454098
+      },
+      "total_ms": 0.838162000036391
+    },
+    {
+      "id": "q029",
+      "question": "How did legal nugget retrieval affect NDCG@10 on the JUA-Juris and JurisTCU jurisprudential datasets?",
+      "retrieved_doc_ids": [
+        "2607.22479",
+        "2607.22479",
+        "2607.22479",
+        "2607.11109",
+        "2607.24449",
+        "2607.11109",
+        "2607.13493",
+        "2607.18825",
+        "2607.18825",
+        "2607.17142"
+      ],
+      "gold_doc_ids": [
+        "2607.22479"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.16491199949086877,
+        "dense": 0.8594390001235297
+      },
+      "total_ms": 1.0243509996143985
+    },
+    {
+      "id": "q030",
+      "question": "What does the LAMAR reranker add beyond semantic relevance, and what two training steps produce it?",
+      "retrieved_doc_ids": [
+        "2607.22042",
+        "2607.22042",
+        "2607.10555",
+        "2607.18152",
+        "2607.14035",
+        "2607.18039",
+        "2607.22042",
+        "2607.10555",
+        "2607.23561",
+        "2607.15253"
+      ],
+      "gold_doc_ids": [
+        "2607.22042"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.1882899996417109,
+        "dense": 0.6940739995116019
+      },
+      "total_ms": 0.8823639991533128
+    },
+    {
+      "id": "q031",
+      "question": "In the SIREN study, how many content-poisoning techniques are used, and how often did SIREN reach rank 1 across the technique trials?",
+      "retrieved_doc_ids": [
+        "2607.21951",
+        "2607.21951",
+        "2607.23718",
+        "2607.23986",
+        "2607.16963",
+        "2607.23273",
+        "2607.15771",
+        "2607.14035",
+        "2607.23718",
+        "2607.16963"
+      ],
+      "gold_doc_ids": [
+        "2607.21951"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.24212400057876948,
+        "dense": 0.7194820000222535
+      },
+      "total_ms": 0.961606000601023
+    },
+    {
+      "id": "q032",
+      "question": "What generative paradigm does DLMRec propose for recommendation, and what tokenizer does it use to encode collaborative signals?",
+      "retrieved_doc_ids": [
+        "2607.21519",
+        "2607.21519",
+        "2607.24255",
+        "2607.10016",
+        "2607.09988",
+        "2607.18786",
+        "2607.18600",
+        "2607.24439",
+        "2607.24607",
+        "2607.11326"
+      ],
+      "gold_doc_ids": [
+        "2607.21519"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.15453200012416346,
+        "dense": 0.7161960002122214
+      },
+      "total_ms": 0.8707280003363849
+    },
+    {
+      "id": "q033",
+      "question": "For the 2026 SISAP Indexing Challenge, what quantization technique and presorting mechanism did the authors use for kNN graph construction on BGE-M3 embeddings?",
+      "retrieved_doc_ids": [
+        "2607.20957",
+        "2607.20957",
+        "2607.16973",
+        "2607.18152",
+        "2607.20393",
+        "2607.24165",
+        "2607.11933",
+        "2607.09316",
+        "2607.12229",
+        "2607.11933"
+      ],
+      "gold_doc_ids": [
+        "2607.20957"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.15834500027267495,
+        "dense": 0.7806319999872358
+      },
+      "total_ms": 0.9389770002599107
+    },
+    {
+      "id": "q034",
+      "question": "What near-optimal dimension lower bound does the paper prove for single-vector embeddings of MAX-IP similarity, and what method's upper bound does it approach?",
+      "retrieved_doc_ids": [
+        "2607.20393",
+        "2607.20393",
+        "2607.20393",
+        "2607.22413",
+        "2607.20957",
+        "2607.20737",
+        "2607.20393",
+        "2607.17184",
+        "2607.23507",
+        "2607.17184"
+      ],
+      "gold_doc_ids": [
+        "2607.20393"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.15762500061100582,
+        "dense": 0.6912590006322716
+      },
+      "total_ms": 0.8488840012432775
+    },
+    {
+      "id": "q035",
+      "question": "What is Zero-Observation Reactivation, and how does DeltaGate perform in the >365-day Video Games bucket?",
+      "retrieved_doc_ids": [
+        "2607.19802",
+        "2607.19802",
+        "2607.23806",
+        "2607.22969",
+        "2607.22969",
+        "2607.23718",
+        "2607.18039",
+        "2607.12257",
+        "2607.14161",
+        "2607.09908"
+      ],
+      "gold_doc_ids": [
+        "2607.19802"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.1565020002090023,
+        "dense": 0.7156740002756123
+      },
+      "total_ms": 0.8721760004846146
+    },
+    {
+      "id": "q036",
+      "question": "What is Query-aware Parallel SID (QP-SID) in TSGR, and what offline improvement did TSGR achieve?",
+      "retrieved_doc_ids": [
+        "2607.18796",
+        "2607.24402",
+        "2607.24402",
+        "2607.18796",
+        "2607.18481",
+        "2607.15576",
+        "2607.10239",
+        "2607.23806",
+        "2607.11326",
+        "2607.10532"
+      ],
+      "gold_doc_ids": [
+        "2607.18796"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.1594220002516522,
+        "dense": 0.6901209999341518
+      },
+      "total_ms": 0.849543000185804
+    },
+    {
+      "id": "q037",
+      "question": "In the RAGAL assistant at AFIR, how did fine-tuning the bge-m3 embedder on real ticket data change recall@10, and under what hardware constraint was it built?",
+      "retrieved_doc_ids": [
+        "2607.18756",
+        "2607.10316",
+        "2607.12257",
+        "2607.23806",
+        "2607.15253",
+        "2607.09822",
+        "2607.18603",
+        "2607.18756",
+        "2607.24663",
+        "2607.19802"
+      ],
+      "gold_doc_ids": [
+        "2607.18756"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.15672399968025275,
+        "dense": 0.7082679994709906
+      },
+      "total_ms": 0.8649919991512434
+    },
+    {
+      "id": "q038",
+      "question": "How does PLAID-PRF perform pseudo-relevance feedback efficiently over PLAID, and how much does it improve over PLAID?",
+      "retrieved_doc_ids": [
+        "2607.18626",
+        "2607.18626",
+        "2607.18626",
+        "2607.12098",
+        "2607.14331",
+        "2607.15555",
+        "2607.10239",
+        "2607.15555",
+        "2607.15555",
+        "2607.14604"
+      ],
+      "gold_doc_ids": [
+        "2607.18626"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.15850900035729865,
+        "dense": 0.7276989999809302
+      },
+      "total_ms": 0.8862080003382289
+    },
+    {
+      "id": "q039",
+      "question": "How does Search-on-Graph-R1 train a compact model for knowledge graph question answering, and against what live database are its trajectories grounded?",
+      "retrieved_doc_ids": [
+        "2607.18481",
+        "2607.18481",
+        "2607.19301",
+        "2607.19301",
+        "2607.14494",
+        "2607.11159",
+        "2607.11464",
+        "2607.10151",
+        "2607.15257",
+        "2607.10463"
+      ],
+      "gold_doc_ids": [
+        "2607.18481"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.1836239998738165,
+        "dense": 0.8462559999316
+      },
+      "total_ms": 1.0298799998054164
+    },
+    {
+      "id": "q040",
+      "question": "What nDCG@10 does jina-reranker-v3.5 reach on BEIR, and how does its hybrid attention schedule work?",
+      "retrieved_doc_ids": [
+        "2607.18152",
+        "2607.18152",
+        "2607.13493",
+        "2607.18152",
+        "2607.23561",
+        "2607.09908",
+        "2607.15591",
+        "2607.19802",
+        "2607.14331",
+        "2607.24165"
+      ],
+      "gold_doc_ids": [
+        "2607.18152"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.18343800002185162,
+        "dense": 0.7455479999407544
+      },
+      "total_ms": 0.928985999962606
+    },
+    {
+      "id": "q041",
+      "question": "What distance metric does the D-NOVA in-storage retrieval accelerator introduce, and what speed and energy gains does it achieve over a CPU baseline?",
+      "retrieved_doc_ids": [
+        "2607.17538",
+        "2607.17538",
+        "2607.17538",
+        "2607.15576",
+        "2607.12229",
+        "2607.12229",
+        "2607.16973",
+        "2607.11465",
+        "2607.10239",
+        "2607.18152"
+      ],
+      "gold_doc_ids": [
+        "2607.17538"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.159221000103571,
+        "dense": 0.6820189992140513
+      },
+      "total_ms": 0.8412399993176223
+    },
+    {
+      "id": "q042",
+      "question": "What does the Matryoshka Hypencoder extend about the original Hypencoder, and what efficiency gain does it provide?",
+      "retrieved_doc_ids": [
+        "2607.17457",
+        "2607.17457",
+        "2607.16973",
+        "2607.12229",
+        "2607.17538",
+        "2607.11354",
+        "2607.18600",
+        "2607.19987",
+        "2607.24232",
+        "2607.18609"
+      ],
+      "gold_doc_ids": [
+        "2607.17457"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.1613079994058353,
+        "dense": 0.7147409996832721
+      },
+      "total_ms": 0.8760489990891074
+    },
+    {
+      "id": "q043",
+      "question": "What is the 'phantom fraction' in the fenced citation-context retriever for case law, and what share did it attribute on ECtHR-PCR?",
+      "retrieved_doc_ids": [
+        "2607.17142",
+        "2607.17142",
+        "2607.22479",
+        "2607.22479",
+        "2607.11109",
+        "2607.10341",
+        "2607.10341",
+        "2607.23893",
+        "2607.22479",
+        "2607.15253"
+      ],
+      "gold_doc_ids": [
+        "2607.17142"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.17952200050785905,
+        "dense": 0.8490999998684856
+      },
+      "total_ms": 1.0286220003763447
+    },
+    {
+      "id": "q044",
+      "question": "What Precision@10 does Adaptive Incident Prioritization (AIP) achieve, and at what median latency does it refresh incident scores?",
+      "retrieved_doc_ids": [
+        "2607.16963",
+        "2607.16963",
+        "2607.15114",
+        "2607.23986",
+        "2607.16963",
+        "2607.11564",
+        "2607.19020",
+        "2607.18039",
+        "2607.23893",
+        "2607.15707"
+      ],
+      "gold_doc_ids": [
+        "2607.16963"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.17139299961854704,
+        "dense": 0.8004340006664279
+      },
+      "total_ms": 0.9718270002849749
+    },
+    {
+      "id": "q045",
+      "question": "What two desirable trie properties does BONSAI target, and what relative improvement does it achieve over state-of-the-art baselines?",
+      "retrieved_doc_ids": [
+        "2607.16633",
+        "2607.16633",
+        "2607.16321",
+        "2607.12946",
+        "2607.12229",
+        "2607.19987",
+        "2607.15253",
+        "2607.18152",
+        "2607.24165",
+        "2607.23006"
+      ],
+      "gold_doc_ids": [
+        "2607.16633"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.15993400029401528,
+        "dense": 0.837454000247817
+      },
+      "total_ms": 0.9973880005418323
+    },
+    {
+      "id": "q046",
+      "question": "How much does RecGPT-V3's Memory Hub cut user-modeling computation, and what did its Latent Intent Reasoning do to output token cost?",
+      "retrieved_doc_ids": [
+        "2607.15591",
+        "2607.15591",
+        "2607.23806",
+        "2607.15591",
+        "2607.10541",
+        "2607.23806",
+        "2607.20863",
+        "2607.18600",
+        "2607.12945",
+        "2607.21333"
+      ],
+      "gold_doc_ids": [
+        "2607.15591"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.170278000041435,
+        "dense": 0.8490350001011393
+      },
+      "total_ms": 1.0193130001425743
+    },
+    {
+      "id": "q047",
+      "question": "What failure mode does SAGA address in agentic text-to-SPARQL generation, and how does its schema-aware grounding work?",
+      "retrieved_doc_ids": [
+        "2607.14494",
+        "2607.18039",
+        "2607.14494",
+        "2607.14494",
+        "2607.15257",
+        "2607.15257",
+        "2607.24663",
+        "2607.18039",
+        "2607.14390",
+        "2607.15253"
+      ],
+      "gold_doc_ids": [
+        "2607.14494"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.16139599938469473,
+        "dense": 1.1634009997578687
+      },
+      "total_ms": 1.3247969991425634
+    },
+    {
+      "id": "q048",
+      "question": "What does CwA (Cluster with Auctions) jointly learn for vector search, and what throughput gain does it achieve when database and query distributions differ?",
+      "retrieved_doc_ids": [
+        "2607.13728",
+        "2607.13728",
+        "2607.12229",
+        "2607.18626",
+        "2607.12188",
+        "2607.10239",
+        "2607.10316",
+        "2607.16973",
+        "2607.13728",
+        "2607.10239"
+      ],
+      "gold_doc_ids": [
+        "2607.13728"
+      ],
+      "recall_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "mrr_at_k": {
+        "1": 1.0,
+        "3": 1.0,
+        "5": 1.0,
+        "10": 1.0
+      },
+      "answer": null,
+      "citations": [],
+      "faithfulness": null,
+      "relevance": null,
+      "judge_parsed": null,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "usd_cost": 0.0,
+      "stage_ms": {
+        "embed": 0.23049500032357173,
+        "dense": 0.7218319997264189
+      },
+      "total_ms": 0.9523270000499906
+    }
+  ]
+}

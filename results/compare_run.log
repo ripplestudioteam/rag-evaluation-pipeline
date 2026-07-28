@@ -1,0 +1,75 @@
+Corpus: 200 docs | Test set: 48 questions
+ingested 550 chunks for chunking (128, 16, 'token')
+evaluated cs128_ov16_dense_k3 (judged=False)
+evaluated cs128_ov16_dense_k5 (judged=False)
+evaluated cs128_ov16_dense_k10 (judged=False)
+evaluated cs128_ov16_hybrid_k3 (judged=False)
+evaluated cs128_ov16_hybrid_k5 (judged=False)
+evaluated cs128_ov16_hybrid_k10 (judged=False)
+evaluated cs128_ov16_hybrid_rerank_k3 (judged=False)
+evaluated cs128_ov16_hybrid_rerank_k5 (judged=False)
+evaluated cs128_ov16_hybrid_rerank_k10 (judged=False)
+ingested 320 chunks for chunking (256, 32, 'token')
+evaluated cs256_ov32_dense_k3 (judged=False)
+evaluated cs256_ov32_dense_k5 (judged=True)
+evaluated cs256_ov32_dense_k10 (judged=False)
+evaluated cs256_ov32_hybrid_k3 (judged=False)
+evaluated cs256_ov32_hybrid_k5 (judged=True)
+evaluated cs256_ov32_hybrid_k10 (judged=False)
+evaluated cs256_ov32_hybrid_rerank_k3 (judged=False)
+evaluated cs256_ov32_hybrid_rerank_k5 (judged=True)
+evaluated cs256_ov32_hybrid_rerank_k10 (judged=False)
+ingested 200 chunks for chunking (512, 64, 'token')
+evaluated cs512_ov64_dense_k3 (judged=False)
+evaluated cs512_ov64_dense_k5 (judged=False)
+evaluated cs512_ov64_dense_k10 (judged=False)
+evaluated cs512_ov64_hybrid_k3 (judged=False)
+evaluated cs512_ov64_hybrid_k5 (judged=False)
+evaluated cs512_ov64_hybrid_k10 (judged=False)
+evaluated cs512_ov64_hybrid_rerank_k3 (judged=False)
+evaluated cs512_ov64_hybrid_rerank_k5 (judged=False)
+evaluated cs512_ov64_hybrid_rerank_k10 (judged=False)
+
+Comparison
+| chunk | strategy | top_k | recall@5 | MRR@10 | faith | rel | tok | USD | p50 
+ms | p95 ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 128 | dense | 3 | 1.000 | 0.990 | — | — | 0 | 0.00000 | 0.9 | 1.2 |
+| 128 | dense | 5 | 1.000 | 0.990 | — | — | 0 | 0.00000 | 0.9 | 1.2 |
+| 128 | dense | 10 | 1.000 | 0.990 | — | — | 0 | 0.00000 | 1.0 | 1.2 |
+| 128 | hybrid | 3 | 1.000 | 0.990 | — | — | 0 | 0.00000 | 4.6 | 8.7 |
+| 128 | hybrid | 5 | 1.000 | 0.990 | — | — | 0 | 0.00000 | 4.3 | 5.7 |
+| 128 | hybrid | 10 | 1.000 | 0.990 | — | — | 0 | 0.00000 | 4.3 | 5.5 |
+| 128 | hybrid_rerank | 3 | 1.000 | 1.000 | — | — | 0 | 0.00000 | 732.2 | 934.5 
+|
+| 128 | hybrid_rerank | 5 | 1.000 | 1.000 | — | — | 0 | 0.00000 | 711.6 | 804.2 
+|
+| 128 | hybrid_rerank | 10 | 1.000 | 1.000 | — | — | 0 | 0.00000 | 741.2 | 813.2
+|
+| 256 | dense | 3 | 0.979 | 0.969 | — | — | 0 | 0.00000 | 1.7 | 2.6 |
+| 256 | dense | 5 | 0.979 | 0.969 | 4.92 | 4.92 | 1072 | 0.00000 | 2.0 | 2.9 |
+| 256 | dense | 10 | 0.979 | 0.969 | — | — | 0 | 0.00000 | 2.0 | 2.7 |
+| 256 | hybrid | 3 | 0.979 | 0.982 | — | — | 0 | 0.00000 | 3.9 | 5.0 |
+| 256 | hybrid | 5 | 0.979 | 0.982 | 5.00 | 5.00 | 1242 | 0.00000 | 3.9 | 5.5 |
+| 256 | hybrid | 10 | 0.979 | 0.982 | — | — | 0 | 0.00000 | 4.1 | 7.2 |
+| 256 | hybrid_rerank | 3 | 1.000 | 1.000 | — | — | 0 | 0.00000 | 1506.2 | 
+1666.9 |
+| 256 | hybrid_rerank | 5 | 1.000 | 1.000 | 4.92 | 5.00 | 1205 | 0.00000 | 
+1456.7 | 1559.9 |
+| 256 | hybrid_rerank | 10 | 1.000 | 1.000 | — | — | 0 | 0.00000 | 1476.2 | 
+1560.8 |
+| 512 | dense | 3 | 0.917 | 0.920 | — | — | 0 | 0.00000 | 1.4 | 1.6 |
+| 512 | dense | 5 | 0.917 | 0.920 | — | — | 0 | 0.00000 | 1.2 | 1.7 |
+| 512 | dense | 10 | 0.917 | 0.920 | — | — | 0 | 0.00000 | 1.2 | 1.5 |
+| 512 | hybrid | 3 | 0.979 | 0.968 | — | — | 0 | 0.00000 | 2.6 | 3.1 |
+| 512 | hybrid | 5 | 0.979 | 0.968 | — | — | 0 | 0.00000 | 2.7 | 3.2 |
+| 512 | hybrid | 10 | 0.979 | 0.968 | — | — | 0 | 0.00000 | 2.8 | 3.6 |
+| 512 | hybrid_rerank | 3 | 1.000 | 1.000 | — | — | 0 | 0.00000 | 2440.8 | 
+2534.1 |
+| 512 | hybrid_rerank | 5 | 1.000 | 1.000 | — | — | 0 | 0.00000 | 2526.8 | 
+2667.1 |
+| 512 | hybrid_rerank | 10 | 1.000 | 1.000 | — | — | 0 | 0.00000 | 2474.3 | 
+2654.5 |
+
+Comparison written to /home/claude/rag-evaluation-pipeline/results/comparison.md
+COMPARE_EXIT=0

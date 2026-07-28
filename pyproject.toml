@@ -1,0 +1,71 @@
+[project]
+name = "rageval"
+version = "0.1.0"
+description = "A retrieval-augmented generation pipeline built around a measurable evaluation harness."
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+dependencies = [
+    "numpy<2",
+    "pydantic>=2.6",
+    "pydantic-settings>=2.2",
+    "typer>=0.12",
+    "rich>=13.7",
+    "tenacity>=8.2",
+    "tiktoken>=0.7",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=2.7",
+    "psycopg[binary]>=3.1",
+    "pgvector>=0.2.5",
+    "feedparser>=6.0",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+# Real LLM providers are optional: the default provider is a deterministic mock,
+# so the test suite and CI never need network access or an API key.
+openai = ["openai>=1.30"]
+anthropic = ["anthropic>=0.28"]
+# The local provider runs a small open-source model on CPU so answer quality can
+# be scored end to end with no API key. It is heavy, hence kept optional.
+local = ["transformers>=4.40", "accelerate>=0.30", "torch>=2.2"]
+dev = ["ruff>=0.5", "pytest>=8.0"]
+
+[project.scripts]
+rageval = "rageval.cli:app"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+# A deliberately strict-but-practical set: pycodestyle, pyflakes, isort, bugbear,
+# comprehensions, pyupgrade, and simplify. Enough to catch real issues without
+# fighting the formatter.
+select = ["E", "F", "I", "B", "C4", "UP", "SIM"]
+ignore = [
+    "E501",  # line length is enforced by the formatter, not the linter
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B011"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+# Put the package on the path so the deterministic suite runs without an install,
+# which is what CI does (it installs only the light deps, not the package).
+pythonpath = ["src"]
+# The default deselects any test marked `llm`; those require a model and are not
+# part of the deterministic, API-free suite that CI runs.
+markers = [
+    "llm: tests that require a live or local language model (excluded from CI)",
+]

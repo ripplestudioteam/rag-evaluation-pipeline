@@ -1,0 +1,35 @@
+# --- Secrets and infrastructure state (never commit) ---
+.env
+.env.*
+!.env.example
+*.tfvars
+*.tfstate
+*.tfstate.*
+credentials
+*.pem
+*.key
+id_rsa*
+
+# --- Corpus and generated caches (reproducible, not committed) ---
+# The corpus is downloaded by scripts/download_corpus.py; only the script is
+# tracked. Caches let the eval suite re-run without re-spending compute or money.
+data/corpus/
+data/cache/
+.rageval_cache/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- OS / editor noise ---
+.DS_Store
+*.swp
