@@ -349,6 +349,28 @@ per-question record) is in `results/eval_*.json`.
 
 A `Makefile` wraps these (`make help`).
 
+### Container image
+
+A runnable image is published to the GitHub Container Registry on every push to
+`main` that passes lint and tests (see `.github/workflows/ci.yml`). Publishing uses
+the workflow's built-in `GITHUB_TOKEN`; no API key or other secret is involved. The
+`Dockerfile` installs the CPU dependencies (including the local-model runtime), so
+the container can run the whole pipeline; models and the corpus are fetched at
+runtime, not baked into the image.
+
+```bash
+# Pull and see the CLI
+docker run --rm ghcr.io/ripplestudioteam/rag-evaluation-pipeline --help
+
+# Run a stage against a Postgres+pgvector instance (bring one up with docker compose)
+docker run --rm --network host \
+  -e RAGEVAL_PG_HOST=localhost \
+  ghcr.io/ripplestudioteam/rag-evaluation-pipeline ingest
+```
+
+The package is private by default when the repository is private; make the GHCR
+package public (or authenticate with `docker login ghcr.io`) to pull it elsewhere.
+
 ---
 
 ## Limitations

@@ -1,0 +1,15 @@
+# Keep the build context small and reproducible: no git metadata, no generated
+# corpus or caches, no local virtualenvs or Python bytecode.
+.git
+.github
+data/corpus
+data/cache
+.rageval_cache
+**/__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+.venv
+venv
+.env
+.env.*
